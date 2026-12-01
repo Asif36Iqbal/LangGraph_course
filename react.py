@@ -15,4 +15,4 @@ def triple(num: float) -> float:
 
 tools = [TavilySearch(max = 3), triple]
 
-llm = ChatOllama(model="qwen3.5:4b", temperature=0).bind_tools(tools)
+llm = ChatOllama(model="qwen3.5:4b", temperature=0,num_ctx=8192,).bind_tools(tools)
